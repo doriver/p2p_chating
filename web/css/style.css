@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f5f7; color: #222; }
+
+.auth { max-width: 360px; margin: 80px auto; padding: 24px; background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+.auth h1 { margin-top: 0; text-align: center; }
+.auth label { display: block; margin-bottom: 12px; font-size: 14px; }
+.auth input { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #ccc; border-radius: 6px; }
+.auth .row { display: flex; gap: 8px; }
+.auth button { flex: 1; padding: 10px; border: 0; border-radius: 6px; background: #0070f3; color: #fff; cursor: pointer; }
+.auth button[data-action="register"] { background: #666; }
+.err { color: #c00; min-height: 1em; font-size: 14px; text-align: center; }
+
+header { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: #fff; border-bottom: 1px solid #eee; }
+header button { padding: 6px 12px; }
+
+.chat-layout { display: flex; height: calc(100vh - 52px); }
+aside { width: 220px; background: #fff; border-right: 1px solid #eee; padding: 12px; overflow-y: auto; }
+aside h3 { margin-top: 0; font-size: 14px; color: #888; }
+#users { list-style: none; padding: 0; margin: 0; }
+#users li { padding: 8px 10px; border-radius: 6px; cursor: pointer; }
+#users li:hover { background: #f0f0f3; }
+#users li.active { background: #0070f3; color: #fff; }
+
+.chat { flex: 1; display: flex; flex-direction: column; }
+.status { padding: 10px 16px; background: #fafafa; border-bottom: 1px solid #eee; font-size: 13px; color: #666; }
+.messages { flex: 1; padding: 16px; overflow-y: auto; }
+.messages .msg { margin-bottom: 8px; max-width: 70%; padding: 8px 12px; border-radius: 12px; background: #e8e8ed; word-break: break-word; }
+.messages .msg.me { background: #0070f3; color: #fff; margin-left: auto; }
+.messages .msg.sys { background: transparent; color: #888; text-align: center; font-size: 12px; max-width: none; }
+
+.send { display: flex; padding: 10px; border-top: 1px solid #eee; background: #fff; }
+.send input { flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 6px; margin-right: 8px; }
+.send button { padding: 8px 16px; }

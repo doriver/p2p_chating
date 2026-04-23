@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>P2P Chat - Login</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <main class="auth">
+    <h1>P2P Chat</h1>
+    <form id="form">
+      <label>Username<input name="username" required autocomplete="username" /></label>
+      <label>Password<input name="password" type="password" required autocomplete="current-password" /></label>
+      <div class="row">
+        <button type="submit" data-action="login">로그인</button>
+        <button type="submit" data-action="register">회원가입</button>
+      </div>
+    </form>
+    <p id="err" class="err"></p>
+  </main>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
